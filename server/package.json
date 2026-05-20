@@ -1,0 +1,32 @@
+{
+  "name": "cameroon-concour-backend",
+  "version": "1.0.0",
+  "description": "this is am application , aim at helping concour student , prepare for the exam , by providing them with past qustion , and a small LLM system , to assist them study",
+  "main": "sever.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wilideparisdenode/concours.git"
+  },
+  "author": "Ndoping Wilson",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/wilideparisdenode/concours/issues"
+  },
+  "homepage": "https://github.com/wilideparisdenode/concours#readme",
+  "dependencies": {
+    "@langchain/anthropic": "^1.4.0",
+    "@langchain/core": "^1.1.47",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "langchain": "^1.4.1",
+    "sequelize": "^6.37.8",
+    "winston": "^3.19.0",
+    "zod": "^4.4.3"
+  }
+}
