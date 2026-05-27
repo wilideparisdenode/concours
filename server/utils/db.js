@@ -1,6 +1,6 @@
 const { Sequelize } = require('sequelize');
 const path = require('path');
-
+const {ChatSession,ChatMessage}=require("../models/Chats.model")
 const sequelize = new Sequelize({
   dialect: 'sqlite',
   // path.resolve('concours.sqlite') creates the file cleanly in your server root directory
@@ -16,7 +16,13 @@ const connectDB = async () => {
     const doc = require("../models/document.module");
     const docC_Schema = require("../models/DocCategory.model");
 
-   
+      ChatMessage.hasMany(ChatSession,{
+  foreignKey: ' sessionId',
+      onDelete: 'SET NULL' 
+      })
+      ChatSession.belongsTo(ChatMessage,{
+          foreignKey: ' sessionId'
+      })
     docC_Schema.hasMany(doc, {
       foreignKey: 'category_id',
       onDelete: 'SET NULL' 

@@ -1,5 +1,5 @@
 const { DataTypes } = require("sequelize");
-const sequelize = require("../utils/db"); // Your database connection configuration file
+const {sequelize} = require("../utils/db"); // Your database connection configuration file
 
 const ChatSession = sequelize.define("ChatSession", {
   id: {
