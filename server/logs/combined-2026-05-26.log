@@ -1,0 +1,59 @@
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:40:36"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:40:45"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:40:50"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:41:09"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:41:14"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:41:26"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:41:30"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:41:34"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:41:41"}
+{"level":"info","message":{"FileName":"Biology 2013","category_id":"6433697e-011c-4002-8142-767b0d15b74a"},"timestamp":"2026-05-26 07:42:01"}
+{"level":"error","message":"Document Pipeline Failure Cannot convert object to primitive value","timestamp":"2026-05-26 07:42:01"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:42:26"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:42:28"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:42:31"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:42:32"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:42:36"}
+{"level":"info","message":"{\"FileName\":\"Biology 2013\",\"category_id\":\"6433697e-011c-4002-8142-767b0d15b74a\"}","timestamp":"2026-05-26 07:42:40"}
+{"level":"error","message":"Document Pipeline Failure documentSchema is not defined","timestamp":"2026-05-26 07:42:45"}
+{"level":"info","message":"Rolling back orphaned asset: concour_documents/onjq4rwcnkoqy3dysb54","timestamp":"2026-05-26 07:42:45"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:43:49"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:44:09"}
+{"level":"info","message":"{\"FileName\":\"Biology 2013\",\"category_id\":\"6433697e-011c-4002-8142-767b0d15b74a\"}","timestamp":"2026-05-26 07:44:21"}
+{"level":"error","message":"Document Pipeline Failure notNull Violation: documents.fileName cannot be null,\nnotNull Violation: documents.filePath cannot be null","timestamp":"2026-05-26 07:44:28"}
+{"level":"info","message":"Rolling back orphaned asset: concour_documents/hbd5cskh8tpzfdjwo3ax","timestamp":"2026-05-26 07:44:28"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:45:00"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:45:02"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:45:05"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:45:09"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:45:19"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:46:00"}
+{"level":"info","message":"{\"fileName\":\"Biology 2013\",\"category_id\":\"6433697e-011c-4002-8142-767b0d15b74a\"}","timestamp":"2026-05-26 07:46:23"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:48:19"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:48:21"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:48:38"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:49:12"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:49:14"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:49:47"}
+{"level":"error","message":"document.find is not a function","timestamp":"2026-05-26 07:50:08"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:50:34"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:52:55"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:52:57"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:55:21"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:55:39"}
+{"level":"error","message":"WHERE parameter \"id\" has invalid \"undefined\" value","timestamp":"2026-05-26 07:55:43"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:56:12"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:58:22"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:58:29"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 07:59:34"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 08:02:07"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 08:02:25"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 08:02:38"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 08:02:49"}
+{"http_code":400,"level":"error","message":"Cloud delete error: Missing required parameter - public_id","name":"Error","timestamp":"2026-05-26 08:03:55"}
+{"level":"error","message":"Missing required parameter - public_id","timestamp":"2026-05-26 08:03:55"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 08:05:12"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 08:05:41"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 08:05:44"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 08:05:46"}
+{"level":"info","message":"Express gateway online and listening","port":"4000","timestamp":"2026-05-26 08:05:59"}

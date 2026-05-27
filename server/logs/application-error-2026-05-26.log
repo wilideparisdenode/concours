@@ -1,0 +1,7 @@
+{"level":"error","message":"Document Pipeline Failure Cannot convert object to primitive value","timestamp":"2026-05-26 07:42:01"}
+{"level":"error","message":"Document Pipeline Failure documentSchema is not defined","timestamp":"2026-05-26 07:42:45"}
+{"level":"error","message":"Document Pipeline Failure notNull Violation: documents.fileName cannot be null,\nnotNull Violation: documents.filePath cannot be null","timestamp":"2026-05-26 07:44:28"}
+{"level":"error","message":"document.find is not a function","timestamp":"2026-05-26 07:50:08"}
+{"level":"error","message":"WHERE parameter \"id\" has invalid \"undefined\" value","timestamp":"2026-05-26 07:55:43"}
+{"http_code":400,"level":"error","message":"Cloud delete error: Missing required parameter - public_id","name":"Error","timestamp":"2026-05-26 08:03:55"}
+{"level":"error","message":"Missing required parameter - public_id","timestamp":"2026-05-26 08:03:55"}

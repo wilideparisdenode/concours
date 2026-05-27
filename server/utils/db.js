@@ -1,19 +1,38 @@
 const { Sequelize } = require('sequelize');
-const config = require('./dbconfig')['development'];
+const path = require('path');
 
-const sequelize = new Sequelize(
-  config.database,
-  config.username,
-  config.password,
-  {
-    host: config.host,
-    dialect: config.dialect,
-    logging: config.logging,
+const sequelize = new Sequelize({
+  dialect: 'sqlite',
+  // path.resolve('concours.sqlite') creates the file cleanly in your server root directory
+  storage: path.resolve('concours.sqlite'),
+  logging: false
+});
+
+const connectDB = async () => {
+  try {
+    await sequelize.authenticate();
+
+    // 1. Load the models inside the initialization boundary
+    const doc = require("../models/document.module");
+    const docC_Schema = require("../models/DocCategory.model");
+
+   
+    docC_Schema.hasMany(doc, {
+      foreignKey: 'category_id',
+      onDelete: 'SET NULL' 
+    });
+
+    doc.belongsTo(docC_Schema, {
+      foreignKey: 'category_id'
+    });
+
+    // 3. Sync structural layers cleanly
+    await sequelize.sync({ alter: false }); 
+    console.log('SQLite connected via Sequelize ORM smoothly!');
+  } catch (error) {
+    console.error('Database connection failed:', error);
+    process.exit(1);
   }
-);
+};
 
-
-
-
-
-module.exports = sequelize;
+module.exports = { connectDB, sequelize };

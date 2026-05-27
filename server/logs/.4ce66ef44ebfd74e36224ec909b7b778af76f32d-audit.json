@@ -1,0 +1,40 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "logs/.4ce66ef44ebfd74e36224ec909b7b778af76f32d-audit.json",
+    "files": [
+        {
+            "date": 1779272083991,
+            "name": "logs/application-error-2026-05-20.log",
+            "hash": "4d00faad9db9208ba6c24dc4e1d26d22e2a716ca4cce7c20eee3730982859064"
+        },
+        {
+            "date": 1779442639615,
+            "name": "logs/application-error-2026-05-22.log",
+            "hash": "97dbba45b085894dea8cdab8314b11acab319c3e1aa69c0514a2e023c072d589"
+        },
+        {
+            "date": 1779504712088,
+            "name": "logs/application-error-2026-05-23.log",
+            "hash": "2fae1200841800528abe7ee9f48a585e959dc30854d63b05083fb6a1e5cb99a7"
+        },
+        {
+            "date": 1779690076555,
+            "name": "logs/application-error-2026-05-25.log",
+            "hash": "d8e5ada396185989f2907680d6800d3d9db296e9eabb590c8d3504518dfe8710"
+        },
+        {
+            "date": 1779777636315,
+            "name": "logs/application-error-2026-05-26.log",
+            "hash": "1bc942b1d7b3da3ea03d52ac1d3a3da195b4d250298bd26b3a4fb579945a03a0"
+        },
+        {
+            "date": 1779862518058,
+            "name": "logs/application-error-2026-05-27.log",
+            "hash": "b40bddeefbd58d7586bff1ee1abe5bd2811ecd4e14b163c7b010671a4e9dd305"
+        }
+    ],
+    "hashType": "sha256"
+}
