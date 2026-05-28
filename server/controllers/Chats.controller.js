@@ -47,4 +47,7 @@ async function handleStudentChat(req, res) {
   }
 }
 
+async function createChatSession(req,res){
+  
+}
 module.exports = { handleStudentChat };

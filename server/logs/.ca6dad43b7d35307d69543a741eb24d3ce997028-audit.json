@@ -34,6 +34,11 @@
             "date": 1779862518061,
             "name": "logs/combined-2026-05-27.log",
             "hash": "181c774d8049e264938f15fbf4a9fb50c3570922f1e91631d3265ab88f0f0836"
+        },
+        {
+            "date": 1779962055761,
+            "name": "logs/combined-2026-05-28.log",
+            "hash": "2249d0e03ab1df5ed276670f44e3779929f0feafb63504b70be328791d456058"
         }
     ],
     "hashType": "sha256"

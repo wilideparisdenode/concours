@@ -1,33 +1,8 @@
 const { DataTypes } = require("sequelize");
-const {sequelize} = require("../utils/db"); // Your database connection configuration file
-
-const ChatSession = sequelize.define("ChatSession", {
-  id: {
-    type: DataTypes.UUID,
-    defaultValue: DataTypes.UUIDV4,
-    primaryKey: true,
-  },
-  studentId: {
-    type: DataTypes.UUID,
-    allowNull: false,
-    comment: "Links this conversation session to a specific logged-in student profile"
-  },
-  title: {
-    type: DataTypes.STRING,
-    allowNull: false,
-    defaultValue: "New Study Session",
-    validate: {
-      notEmpty: true,
-    }
-  }
-}, {
-  timestamps: true, 
-  tableName: "chat_sessions"
-});
+const { sequelize } = require("../utils/db"); 
 
 
-
-
+// 2. Define the ChatMessage Model (Cleaned up foreign key properties)
 const ChatMessage = sequelize.define("ChatMessage", {
   id: {
     type: DataTypes.UUID,
@@ -36,12 +11,7 @@ const ChatMessage = sequelize.define("ChatMessage", {
   },
   sessionId: {
     type: DataTypes.UUID,
-    allowNull: false,
-    references: {
-      model: "chat_sessions",
-      key: "id"
-    },
-    onDelete: "CASCADE" // If a student deletes a session, wipe all its messages automatically!
+    allowNull: false, // Keeps the constraint tight
   },
   sender: {
     type: DataTypes.ENUM("human", "ai"),
@@ -67,4 +37,6 @@ const ChatMessage = sequelize.define("ChatMessage", {
   tableName: "chat_messages"
 });
 
-module.exports = {ChatSession,ChatMessage};
+
+
+module.exports =  ChatMessage 

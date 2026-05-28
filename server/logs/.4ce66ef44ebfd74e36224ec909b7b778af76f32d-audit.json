@@ -34,6 +34,11 @@
             "date": 1779862518058,
             "name": "logs/application-error-2026-05-27.log",
             "hash": "b40bddeefbd58d7586bff1ee1abe5bd2811ecd4e14b163c7b010671a4e9dd305"
+        },
+        {
+            "date": 1779962055757,
+            "name": "logs/application-error-2026-05-28.log",
+            "hash": "c79c8727ac210a62364c843c5a5ce86aac3c28ebf347fa83dbe190cb5abe7432"
         }
     ],
     "hashType": "sha256"

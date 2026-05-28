@@ -10,7 +10,7 @@ const cookieParser=require("cookie-parser")
 const app = express();
 const docRouter=require("./routes/document.route");
 connectDB();
-app.use(cookieParser())
+app.use(cookieParser());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true })); // Fixed deprecated warning
 
